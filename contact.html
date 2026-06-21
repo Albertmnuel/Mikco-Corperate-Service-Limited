@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MIKCO Corporate Services Limited</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-corporate-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold text-uppercase" href="index.html">
+                <i class="fa-solid fa-building-circle-check me-2 text-custom-green"></i> MCSL
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Our Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header text-white py-5 bg-dark">
+        <div class="container text-center" data-aos="fade-down">
+            <h1 class="fw-bold">Get In Touch</h1>
+            <p class="text-muted small">Home / Contact Us</p>
+        </div>
+    </div>
+
+    <section class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <h2 class="fw-bold text-corporate-dark mb-3">Reach Our Offices Directly</h2>
+                    <p class="text-muted">Drop us your documentation inquiries and our consultation team will address your file within 24 business hours.</p>
+                    
+                    <div class="d-flex align-items-center mt-4">
+                        <div class="contact-icon bg-green-light text-custom-green me-3"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Office Address</h6>
+                            <small class="text-muted">55 Ugbomro/Uku Road, Omasev Plaza, Effurun, Delta State.</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mt-3">
+                        <div class="contact-icon bg-green-light text-custom-green me-3"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Phone Channels</h6>
+                            <small class="text-muted">08033912475 | 08058555990 | 08024580373</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="card border-0 shadow-lg p-4 p-md-5 rounded-4">
+                        <form action="https://formspree.io/f/maqzjwqk" method="POST">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Full Name</label>
+                                    <input type="text" name="name" class="form-control bg-light border-0 py-2" required placeholder="John Doe">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Email Address</label>
+                                    <input type="email" name="email" class="form-control bg-light border-0 py-2" required placeholder="name@company.com">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small fw-bold text-muted">Requested Service</label>
+                                    <select name="service" class="form-select bg-light border-0 py-2" required>
+                                        <option value="" disabled selected>Select an option...</option>
+                                        <option value="CAC Business Name">Business Name / Incorporation</option>
+                                        <option value="Annual Returns">Filing CAC Annual Returns</option>
+                                        <option value="Tax Audits">Tax Management Consultant / Audit</option>
+                                        <option value="Statutory Codes">Statutory Schemes (ITF/NSITF/DPR)</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small fw-bold text-muted">Inquiry Details</label>
+                                    <textarea name="message" rows="4" class="form-control bg-light border-0 py-2" required placeholder="Provide details about your corporate documentation needs..."></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-green text-white w-100 py-2 fw-bold shadow-sm">Send Inquiry</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-corporate-dark text-white pt-5 pb-3 border-top border-success">
+        <div class="container text-center small text-muted">&copy; 2026 MIKCO Corporate Services Limited. All Rights Reserved.</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800, 
+            once: true     
+        });
+    </script>
+</body>
+</html>
